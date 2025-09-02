@@ -1,11 +1,11 @@
 export default defineAppConfig({
-  title: 'Sink',
-  email: 'sink.cool@miantiao.me',
-  github: 'https://github.com/ccbikai/sink',
-  twitter: 'https://sink.cool/kai',
-  telegram: 'https://sink.cool/telegram',
-  mastodon: 'https://sink.cool/mastodon',
-  blog: 'https://sink.cool/blog',
+  title: 'ManGoSink',
+  email: '1@11l.nl',
+  github: 'https://s.11l.nl/github',
+  twitter: 'https://s.11l.nl/kai',
+  telegram: 'https://s.11l.nl/telegram',
+  mastodon: 'https://s.11l.nl/mastodon',
+  blog: 'https://s.11l.nl/blog',
   description: 'A Simple / Speedy / Secure Link Shortener with Analytics, 100% run on Cloudflare.',
   image: 'https://sink.cool/banner.png',
   previewTTL: 300, // 5 minutes
